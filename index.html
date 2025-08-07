@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String Matching Visualization</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>String Matching Algorithm Visualization</h1>
+        <div class="input-section">
+            <input type="text" id="text-input" placeholder="Enter the text" />
+            <input type="text" id="pattern-input" placeholder="Enter the pattern" />
+        </div>
+        <div class="button-section">
+            <!-- Buttons to trigger Naive and Rabin-Karp algorithms -->
+            <button onclick="runNaive()">Run Naive Algorithm</button>
+            <button onclick="runRabinKarp()">Run Rabin-Karp Algorithm</button>
+        </div>
+        <div id="output-section">
+            <h3>Output Visualization</h3>
+            <pre id="visualization"></pre>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
